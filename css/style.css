@@ -1,0 +1,252 @@
+/* Adam Tan HW2 */
+
+body {
+    background-color: #ffffff;
+    color: #222222;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #1a1a1a;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 1.9rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* hobbies page doesnt have a header so i just styled the h1 directly */
+body > h1 {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-size: 1.9rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 25px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+section {
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin-bottom: 22px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+}
+
+section h2 {
+    font-size: 1rem;
+    color: #111111;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 6px;
+}
+
+/* socials */
+.socials-container {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.socials-container img {
+    height: 44px;
+    width: auto;
+    display: block;
+    border: 1px solid #cccccc;
+}
+
+/* table of contents - plain list style */
+nav ul {
+    padding-left: 18px;
+    list-style: disc;
+}
+
+nav ul li {
+    margin-bottom: 6px;
+}
+
+nav ul li a {
+    color: #0055cc;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #000000;
+}
+
+/* about me section */
+section h3 {
+    margin-bottom: 8px;
+}
+
+section h3 a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #1a1a1a;
+    padding: 7px 16px;
+    display: inline-block;
+    font-size: 14px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+section h3 a:hover {
+    background-color: #444444;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 15px;
+    font-style: italic;
+    font-size: 13px;
+    border-top: 3px solid #444444;
+    margin-top: 10px;
+}
+
+/* hobbies page */
+
+.back-link {
+    color: #0055cc;
+    text-decoration: underline;
+    display: inline-block;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #000000;
+}
+
+figure {
+    display: inline-block;
+    text-align: center;
+    margin-top: 10px;
+    margin-right: 15px;
+}
+
+figure img {
+    max-width: 220px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid #cccccc;
+    object-fit: cover;
+}
+
+figcaption {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.piano-content {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.piano-content p {
+    max-width: 380px;
+    padding-top: 10px;
+}
+
+/* games layout */
+.games-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.games-grid p {
+    grid-column: 1 / -1;
+    color: #555555;
+}
+
+article {
+    background-color: #efefef;
+    padding: 16px;
+    border: 1px solid #cccccc;
+    border-top: 3px solid #1a1a1a;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+dt {
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+dd {
+    color: #444444;
+    margin-left: 0;
+    padding-left: 10px;
+    margin-bottom: 4px;
+    border-left: 3px solid #cccccc;
+}
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.4rem;
+        letter-spacing: 2px;
+    }
+
+    body > h1 {
+        font-size: 1.4rem;
+        letter-spacing: 2px;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .piano-content {
+        flex-direction: column;
+    }
+}
